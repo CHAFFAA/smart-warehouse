@@ -1,0 +1,39 @@
+# Hyperparamètres pour l'entraînement RL
+
+rl:
+  algorithm: "PPO"
+  policy: "MlpPolicy"
+  learning_rate: 0.0003
+  gamma: 0.99
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  clip_range: 0.2
+  gae_lambda: 0.95
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+
+# Training configuration
+training:
+  total_timesteps: 100000
+  eval_freq: 10000
+  save_freq: 50000
+  n_eval_episodes: 10
+  use_curriculum: true
+  
+# Device
+device: "cuda"  # "cuda" or "cpu"
+
+# Logging
+logging:
+  use_tensorboard: true
+  use_wandb: false
+  log_interval: 100
+  tensorboard_log: "./logs/tensorboard/"
+  
+# Model saving
+model:
+  save_path: "./models/"
+  checkpoint_path: "./models/checkpoints/"
+  best_model_path: "./models/best_models/"

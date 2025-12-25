@@ -1,0 +1,26 @@
+# Configuration du LLM Coordinator
+
+llm:
+  provider: "openai"  # "openai" or "anthropic"
+  model: "gpt-4o-mini"
+  temperature: 0.3
+  max_tokens: 500
+  timeout: 30
+  
+# Coordination settings
+coordination:
+  replan_frequency: 50  # Replanner tous les X steps
+  use_fallback: true    # Utiliser fallback si LLM fail
+  enable_replanning: true
+  max_retries: 3
+  
+# Prompts
+prompts:
+  use_chain_of_thought: true
+  include_history: true
+  max_history_length: 5
+  
+# API Keys (will be loaded from .env)
+api_keys:
+  openai: ${OPENAI_API_KEY}
+  anthropic: ${ANTHROPIC_API_KEY}

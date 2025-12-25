@@ -1,0 +1,10 @@
+gymnasium
+stable-baselines3
+numpy
+pygame
+matplotlib
+openai
+pyyaml
+python-dotenv
+tqdm
+tensorboard

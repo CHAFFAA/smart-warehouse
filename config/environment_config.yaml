@@ -1,0 +1,25 @@
+# Configuration de l'environnement Warehouse
+
+environment:
+  grid_size: [15, 15]
+  n_robots: 3
+  n_items: 8
+  n_obstacles: 12
+  max_steps: 500
+
+# Reward function
+rewards:
+  item_collected: 100
+  item_delivered: 200
+  step_penalty: -1
+  collision_robot: -50
+  collision_obstacle: -20
+  task_completed: 50
+  invalid_action: -10
+  reach_goal: 10
+
+# Rendering
+render:
+  mode: null  # 'human' or null
+  cell_size: 40
+  fps: 10
